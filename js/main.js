@@ -22,6 +22,7 @@ noteBtn.addEventListener("click", () => {
   noteBtn.textContent = isHidden ? "Show note" : "Hide note";
   noteBtn.setAttribute("aria-expanded", !isHidden);
 });
+
 // Switches data-bs-theme on the html tag between light and dark, and updates the button text and aria-pressed.
 const themeBtn = document.querySelector("#themeBtn");
 
