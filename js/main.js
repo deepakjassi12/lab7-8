@@ -22,6 +22,16 @@ noteBtn.addEventListener("click", () => {
   noteBtn.textContent = isHidden ? "Show note" : "Hide note";
   noteBtn.setAttribute("aria-expanded", !isHidden);
 });
+// Switches data-bs-theme on the html tag between light and dark, and updates the button text and aria-pressed.
+const themeBtn = document.querySelector("#themeBtn");
+
+themeBtn.addEventListener("click", () => {
+  const root = document.documentElement;
+  const goDark = root.getAttribute("data-bs-theme") !== "dark";
+  root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+  themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+  themeBtn.setAttribute("aria-pressed", goDark);
+});
 
 // PART C: CARDS FROM THE ARRAY
 // - priceLabel(price): "Free" if 0, "Under $5" if less than 5, else "$" + price.
