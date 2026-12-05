@@ -13,6 +13,15 @@
 const pageTitle = document.querySelector("#pageTitle");
 pageTitle.textContent = "Deepak's Epic Campus Cafe";
 
+// When the button is clicked it hides or shows the note, swaps the button text, and updates aria-expanded.
+const note = document.querySelector("#note");
+const noteBtn = document.querySelector("#noteBtn");
+
+noteBtn.addEventListener("click", () => {
+  const isHidden = note.classList.toggle("d-none");
+  noteBtn.textContent = isHidden ? "Show note" : "Hide note";
+  noteBtn.setAttribute("aria-expanded", !isHidden);
+});
 
 // PART C: CARDS FROM THE ARRAY
 // - priceLabel(price): "Free" if 0, "Under $5" if less than 5, else "$" + price.
