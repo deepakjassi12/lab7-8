@@ -9,6 +9,11 @@
 // - Dark mode button (#themeBtn): switch data-bs-theme on <html>
 //   between "light" and "dark", change its text, and update aria-pressed.
 
+// Grabbing the h1 and changing its text to my own title with textContent.
+const pageTitle = document.querySelector("#pageTitle");
+pageTitle.textContent = "Deepak's Epic Campus Cafe";
+
+
 // PART C: CARDS FROM THE ARRAY
 // - priceLabel(price): "Free" if 0, "Under $5" if less than 5, else "$" + price.
 // - cardHTML(item): returns the HTML for one card
